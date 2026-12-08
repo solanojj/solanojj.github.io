@@ -8,20 +8,130 @@
 </head>
 <body>
 <main>
-  <p><a href="./">← Plica</a></p>
-  <h1>Política de Privacidade</h1>
-  <p>O Plica é um cliente de email para Windows, de uso pessoal, que roda inteiramente no computador do usuário.</p>
+  <p><a href="./">← Plica</a> · <a href="#en">English version</a></p>
+  <h1>Política de Privacidade do Plica</h1>
+  <p><i>Vigente desde 8 de dezembro de 2026.</i></p>
+
+  <p>O Plica é um aplicativo de email para Windows que roda inteiramente no computador de quem o usa. Esta política explica
+     quais dados o Plica acessa, como os usa, onde os guarda, com quem (não) os compartilha e como apagá-los.
+     Ela vale para contas do Google (Gmail) e da Microsoft (Outlook) conectadas ao Plica.</p>
+
+  <h2>1. Quem é responsável</h2>
+  <p>O Plica é um projeto independente, mantido por um desenvolvedor individual. <b>O Plica não tem servidor próprio</b>:
+     o desenvolvedor não recebe, não vê e não guarda nenhum dado dos usuários. Todo o processamento acontece no computador do usuário.</p>
+
+  <h2>2. Dados do Google que o Plica acessa</h2>
+  <p>Quando você conecta uma conta Google, o Plica pede estas permissões (escopos OAuth):</p>
   <ul>
-    <li><b>Sem servidor próprio:</b> o Plica conversa diretamente com o Gmail (Google) e com o Outlook (Microsoft). Nenhum email, contato ou dado de conta passa por servidores do Plica, porque eles não existem.</li>
-    <li><b>Dados acessados:</b> emails, marcadores/pastas e endereços das contas que o próprio usuário conecta, apenas para exibi-los, organizá-los e enviar mensagens a pedido dele.</li>
-    <li><b>Armazenamento:</b> os tokens de acesso ficam no Gerenciador de Credenciais do Windows; o cache de emails e as configurações ficam em arquivos locais no computador do usuário.</li>
-    <li><b>Compartilhamento:</b> nenhum dado é vendido, compartilhado ou enviado a terceiros, nem usado para publicidade ou para treinar modelos de IA.</li>
-    <li><b>Remoção:</b> ao remover uma conta no Plica, seus dados locais são apagados. O acesso também pode ser revogado a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><code>gmail.modify</code>: ler seus emails, marcadores e anexos; marcar como lido/não lido; arquivar, mover, aplicar marcadores e enviar para a lixeira.</li>
+    <li><code>gmail.send</code>: enviar emails que você escreve, responde ou encaminha no Plica.</li>
+    <li><code>openid</code>, <code>email</code>, <code>profile</code>: saber qual conta foi conectada (endereço de email, nome e foto) para exibi-la no app.</li>
   </ul>
-  <p>O uso de informações recebidas das APIs do Google segue a
+  <p>Na prática, o Plica acessa: cabeçalhos das mensagens (remetente, destinatários, assunto, data), corpo das mensagens,
+     anexos, marcadores/pastas, estado de leitura e o seu endereço, nome e foto de perfil.</p>
+
+  <h2>3. Como esses dados são usados</h2>
+  <p>Os dados são usados <b>apenas</b> para oferecer as funções de cliente de email que você usa no app:</p>
+  <ul>
+    <li>mostrar a caixa de entrada, as pastas e o conteúdo dos emails;</li>
+    <li>buscar emails, inclusive com uma busca local no seu computador;</li>
+    <li>escrever, responder, encaminhar, agendar e enviar emails;</li>
+    <li>arquivar, mover, marcar, adiar e apagar emails quando você pede, ou quando uma regra que você mesmo criou é aplicada;</li>
+    <li>avisar sobre emails novos e mostrar o número de não lidos;</li>
+    <li>cancelar a inscrição em listas de email quando você clica no botão "Cancelar inscrição".</li>
+  </ul>
+  <p>O Plica <b>não</b> usa seus dados para publicidade, perfis de usuário, análise de comportamento, venda de dados ou
+     treinamento de modelos de inteligência artificial. Não há rastreamento, telemetria nem coleta de estatísticas de uso.</p>
+
+  <h2>4. Onde os dados ficam guardados</h2>
+  <ul>
+    <li><b>Credenciais:</b> os tokens de acesso OAuth ficam no Gerenciador de Credenciais do Windows, protegidos pela sua conta do Windows. O Plica nunca vê nem guarda a sua senha.</li>
+    <li><b>Cache:</b> para abrir rápido e funcionar sem internet, o Plica guarda uma cópia de parte dos emails (lista e mensagens abertas recentemente) em arquivos na pasta do aplicativo, no seu computador.</li>
+    <li><b>Configurações:</b> assinaturas, respostas prontas, regras, lembretes e preferências ficam em arquivos locais no seu computador.</li>
+  </ul>
+  <p>Nada disso é enviado ao desenvolvedor nem a nenhum servidor do Plica.</p>
+
+  <h2>5. Compartilhamento com terceiros</h2>
+  <p>O Plica <b>não vende, não aluga e não compartilha</b> dados do usuário com terceiros. As únicas conexões que o app faz são:</p>
+  <ul>
+    <li><b>Google e Microsoft</b>, diretamente, para ler e enviar seus emails pelas APIs oficiais;</li>
+    <li><b>servidores dos remetentes</b>, apenas quando um email contém imagens externas (que são carregadas como em qualquer cliente de email) ou quando você clica em "Cancelar inscrição" (o Plica envia o pedido de descadastro ao endereço indicado pelo próprio remetente);</li>
+    <li><b>GitHub</b>, para verificar e baixar atualizações do Plica. Essa verificação não envia nenhum dado seu.</li>
+  </ul>
+
+  <h2>6. Uso Limitado (Google API Services User Data Policy)</h2>
+  <p>O uso e a transferência, pelo Plica, de informações recebidas das APIs do Google para qualquer outro aplicativo seguem a
      <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>,
-     incluindo os requisitos de Uso Limitado.</p>
-  <p>Contato: <a href="https://github.com/solanojj/plica-releases/issues">issues do repositório do Plica</a>.</p>
+     incluindo os requisitos de Uso Limitado. Em especial:</p>
+  <ul>
+    <li>os dados do Google são usados só para oferecer e melhorar as funções de email visíveis ao usuário;</li>
+    <li>não são transferidos a terceiros, exceto quando necessário para essas funções, por exigência legal ou com seu consentimento;</li>
+    <li>não são usados para publicidade;</li>
+    <li>nenhuma pessoa lê seus dados, exceto você;</li>
+    <li>não são usados para desenvolver, melhorar ou treinar modelos de IA ou de aprendizado de máquina generalizados.</li>
+  </ul>
+
+  <h2>7. Retenção e exclusão</h2>
+  <ul>
+    <li>Os dados ficam no seu computador só enquanto a conta estiver conectada ao Plica.</li>
+    <li>Ao <b>remover uma conta</b> nas configurações do Plica, os tokens e o cache dessa conta são apagados do computador.</li>
+    <li>Ao <b>desinstalar</b> o Plica, você pode apagar também a pasta de dados do aplicativo (<code>%APPDATA%\com.plica.app</code>).</li>
+    <li>Você pode revogar o acesso do Plica a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Google) ou <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> (Microsoft).</li>
+  </ul>
+
+  <h2>8. Segurança</h2>
+  <p>O login usa OAuth 2.0 com PKCE pelo navegador do sistema; o Plica nunca recebe sua senha. Toda a comunicação com o Google
+     e a Microsoft é feita por HTTPS. As credenciais ficam no cofre do Windows, e as atualizações do app são assinadas digitalmente.</p>
+
+  <h2>9. Crianças</h2>
+  <p>O Plica não é destinado a menores de 13 anos e não coleta dados de crianças de forma intencional.</p>
+
+  <h2>10. Alterações e contato</h2>
+  <p>Mudanças nesta política serão publicadas nesta página, com a data de vigência atualizada.
+     Dúvidas ou pedidos: abra uma solicitação em <a href="https://github.com/solanojj/plica-releases/issues">github.com/solanojj/plica-releases/issues</a>.</p>
+
+  <hr>
+
+  <h1 id="en">Plica Privacy Policy (English)</h1>
+  <p><i>Effective December 8, 2026.</i></p>
+  <p>Plica is a Windows email client that runs entirely on the user's computer. It has <b>no backend server</b>: the developer never receives, sees or stores any user data.</p>
+
+  <h2>Google data accessed</h2>
+  <ul>
+    <li><code>gmail.modify</code>: read messages, labels and attachments; mark read/unread; archive, move, label and trash messages.</li>
+    <li><code>gmail.send</code>: send messages the user writes, replies to or forwards.</li>
+    <li><code>openid</code>, <code>email</code>, <code>profile</code>: identify the connected account (address, name, photo) to display it in the app.</li>
+  </ul>
+
+  <h2>How the data is used</h2>
+  <p>Only to provide the user-facing email features: showing, searching, composing, sending, scheduling, organizing (including user-defined rules),
+     notifying about new mail, and unsubscribing from mailing lists when the user clicks "Unsubscribe". No advertising, profiling, analytics,
+     telemetry, data sale or AI/ML model training.</p>
+
+  <h2>Storage</h2>
+  <p>OAuth tokens are stored in Windows Credential Manager. A local cache of messages and the app settings are stored in files on the user's computer.
+     Nothing is sent to the developer or to any Plica server.</p>
+
+  <h2>Sharing</h2>
+  <p>Plica does not sell, rent or share user data. It only connects directly to Google and Microsoft APIs; to senders' servers when an email contains
+     remote images or when the user asks to unsubscribe; and to GitHub to check for app updates (no user data is sent).</p>
+
+  <h2>Limited Use</h2>
+  <p>Plica's use and transfer to any other app of information received from Google APIs will adhere to the
+     <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+     including the Limited Use requirements. Google user data is not used for advertising, is not read by humans, is not transferred to third parties
+     except as needed to provide the user-facing features, and is not used to develop, improve or train generalized AI/ML models.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Data stays on the user's computer only while the account is connected. Removing an account in Plica deletes its tokens and cache;
+     uninstalling allows deleting the app data folder (<code>%APPDATA%\com.plica.app</code>). Access can be revoked at any time at
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Security</h2>
+  <p>Sign-in uses OAuth 2.0 with PKCE in the system browser; Plica never receives the user's password. All API traffic uses HTTPS, and app updates are digitally signed.</p>
+
+  <h2>Contact</h2>
+  <p><a href="https://github.com/solanojj/plica-releases/issues">github.com/solanojj/plica-releases/issues</a></p>
 </main>
 </body>
 </html>
